@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browse BidBox service categories and requirements posted by customers.">
+    <title>BidBox | Services</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Mono:wght@400;500&family=Host+Grotesk:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <nav class="container nav-bar" aria-label="Primary navigation">
+            <a class="brand" href="index.html" aria-label="BidBox home">Bid<span>Box</span></a>
+            <button class="menu-button" id="menuButton" type="button" aria-label="Toggle navigation" aria-expanded="false">Menu</button>
+            <div class="nav-links" id="navLinks">
+                <a href="index.html">Home</a><a href="services.html" aria-current="page">Services</a><a href="post-requirement.html">Post requirement</a><a href="dashboard.html">Dashboard</a><a href="about.html">About</a>
+            </div>
+            <div class="nav-actions"><button class="theme-button" id="themeButton" type="button" aria-label="Switch to dark mode" aria-pressed="false"><span class="theme-icon" aria-hidden="true">☾</span><span class="theme-label">Dark mode</span></button><button class="logout-button" id="logoutButton" type="button">Logout</button></div>
+        </nav>
+    </header>
+
+    <main class="container page-content">
+        <section class="page-heading"><h1>Explore services</h1><p>Browse service categories and check requirements posted by customers.</p></section>
+
+        <section aria-labelledby="categoryHeading">
+            <h2 id="categoryHeading" class="visually-hidden">Service categories</h2>
+            <div class="card-grid four-columns category-list">
+                <article class="category-card"><h3>Photography</h3><p>Wedding, event and product photography.</p></article>
+                <article class="category-card"><h3>Catering</h3><p>Food and event catering services.</p></article>
+                <article class="category-card"><h3>Web development</h3><p>Websites and digital solutions.</p></article>
+                <article class="category-card"><h3>Graphic design</h3><p>Logos, posters and branding.</p></article>
+                <article class="category-card"><h3>Event planning</h3><p>Planning and managing events.</p></article>
+                <article class="category-card"><h3>Tutoring</h3><p>Academic and skill-based tutoring.</p></article>
+                <article class="category-card"><h3>Home services</h3><p>Repairs and home maintenance.</p></article>
+                <article class="category-card"><h3>Makeup</h3><p>Bridal and party makeup services.</p></article>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2 class="section-title">Open requirements</h2>
+            <div id="requirementsList" class="card-grid two-columns"><p class="empty-message">Loading requirements…</p></div>
+        </section>
+    </main>
+
+    <footer class="site-footer"><div class="container footer-layout"><div><h2>BidBox</h2><p>Your requirements. Their bids. Your choice.</p></div><p class="footer-note">Academic project demonstration | AIML B1 | 2026 to 2027</p></div></footer>
+</body>
+</html>
