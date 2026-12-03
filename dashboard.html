@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Review your BidBox requirements and submitted bids.">
+    <title>BidBox | Dashboard</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Mono:wght@400;500&family=Host+Grotesk:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header class="site-header"><nav class="container nav-bar" aria-label="Primary navigation"><a class="brand" href="index.html" aria-label="BidBox home">Bid<span>Box</span></a><button class="menu-button" id="menuButton" type="button" aria-label="Toggle navigation" aria-expanded="false">Menu</button><div class="nav-links" id="navLinks"><a href="index.html">Home</a><a href="services.html">Services</a><a href="post-requirement.html">Post requirement</a><a href="dashboard.html" aria-current="page">Dashboard</a><a href="about.html">About</a></div><div class="nav-actions"><button class="theme-button" id="themeButton" type="button" aria-label="Switch to dark mode" aria-pressed="false"><span class="theme-icon" aria-hidden="true">☾</span><span class="theme-label">Dark mode</span></button><button class="logout-button" id="logoutButton" type="button">Logout</button></div></nav></header>
+    <main class="container page-content">
+        <section class="page-heading"><h1>Dashboard</h1><p id="dashboardGreeting">Welcome to your dashboard.</p></section>
+        <section class="stats-grid section" aria-label="Account summary">
+            <article class="stat-card"><p>Requirements posted</p><strong class="stat-number" id="statRequirements">0</strong></article>
+            <article class="stat-card"><p>Bids submitted</p><strong class="stat-number" id="statBids">0</strong></article>
+            <article class="stat-card"><p>My open requirements</p><strong class="stat-number" id="statOpen">0</strong></article>
+        </section>
+        <section class="section"><h2 class="section-title">My requirements</h2><div id="myRequirements" class="stack-list"></div></section>
+        <section class="section"><h2 class="section-title">My bids</h2><div id="myBids" class="stack-list"></div></section>
+    </main>
+    <footer class="site-footer"><div class="container footer-layout"><div><h2>BidBox</h2><p>Your requirements. Their bids. Your choice.</p></div><p class="footer-note">Academic project demonstration | AIML B1 | 2026 to 2027</p></div></footer>
+</body>
+</html>
