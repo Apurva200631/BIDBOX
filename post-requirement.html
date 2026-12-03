@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Post a service requirement on BidBox for providers to review and bid on.">
+    <title>BidBox | Post a requirement</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Mono:wght@400;500&family=Host+Grotesk:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header class="site-header"><nav class="container nav-bar" aria-label="Primary navigation"><a class="brand" href="index.html" aria-label="BidBox home">Bid<span>Box</span></a><button class="menu-button" id="menuButton" type="button" aria-label="Toggle navigation" aria-expanded="false">Menu</button><div class="nav-links" id="navLinks"><a href="index.html">Home</a><a href="services.html">Services</a><a href="post-requirement.html" aria-current="page">Post requirement</a><a href="dashboard.html">Dashboard</a><a href="about.html">About</a></div><div class="nav-actions"><button class="theme-button" id="themeButton" type="button" aria-label="Switch to dark mode" aria-pressed="false"><span class="theme-icon" aria-hidden="true">☾</span><span class="theme-label">Dark mode</span></button><button class="logout-button" id="logoutButton" type="button">Logout</button></div></nav></header>
+    <main class="container page-content">
+        <section class="form-section">
+            <div class="page-heading"><h1>Post a requirement</h1><p>Tell service providers what you need. They can then submit their bids.</p></div>
+            <form id="requirementForm" class="content-panel form-card">
+                <label for="reqTitle">Requirement title</label>
+                <input id="reqTitle" name="title" type="text" required placeholder="Example: Need a wedding photographer">
+                <label for="reqCategory">Service category</label>
+                <select id="reqCategory" name="category" required><option>Photography</option><option>Catering</option><option>Web Development</option><option>Graphic Design</option><option>Event Planning</option><option>Tutoring</option><option>Home Services</option><option>Makeup</option></select>
+                <label for="reqDescription">Description</label>
+                <textarea id="reqDescription" name="description" rows="4" required placeholder="Explain your requirement…"></textarea>
+                <label for="reqLocation">City</label>
+                <input id="reqLocation" name="location" type="text" autocomplete="address-level2" required placeholder="Example: Solapur">
+                <label for="reqBudget">Expected budget (₹)</label>
+                <input id="reqBudget" name="budget" type="number" inputmode="decimal" min="1" required placeholder="Enter your budget">
+                <button class="primary-button" type="submit">Publish requirement</button>
+                <p id="requirementMessage" class="form-message" role="status" aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
+    <footer class="site-footer"><div class="container footer-layout"><div><h2>BidBox</h2><p>Your requirements. Their bids. Your choice.</p></div><p class="footer-note">Academic project demonstration | AIML B1 | 2026 to 2027</p></div></footer>
+</body>
+</html>
