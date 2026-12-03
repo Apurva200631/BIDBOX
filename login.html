@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sign in or create a BidBox marketplace account.">
+    <title>BidBox | Sign in</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Mono:wght@400;500&family=Host+Grotesk:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body class="login-page">
+    <main class="login-card">
+        <div class="login-top-row">
+            <a class="brand login-brand" href="login.html" aria-label="BidBox sign in">Bid<span>Box</span></a>
+            <button class="theme-button" id="themeButton" type="button" aria-label="Switch to dark mode" aria-pressed="false"><span class="theme-icon" aria-hidden="true">☾</span><span class="theme-label">Dark mode</span></button>
+        </div>
+
+        <h1>Welcome to BidBox</h1>
+        <p class="login-intro">Login or create your marketplace account.</p>
+
+        <div class="tab-buttons" role="tablist" aria-label="Account access">
+            <button id="loginTab" class="tab-button active" type="button" role="tab" aria-selected="true">Login</button>
+            <button id="registerTab" class="tab-button" type="button" role="tab" aria-selected="false">Register</button>
+        </div>
+
+        <form id="loginForm" class="form-stack">
+            <label for="loginEmail">Email address</label>
+            <input id="loginEmail" name="email" type="email" autocomplete="email" required placeholder="Enter your email">
+
+            <label for="loginPassword">Password</label>
+            <input id="loginPassword" name="password" type="password" autocomplete="current-password" required placeholder="Enter your password">
+
+            <button class="primary-button full-width" type="submit">Login</button>
+            <p id="loginMessage" class="form-message" role="status" aria-live="polite"></p>
+        </form>
+
+        <form id="registerForm" class="form-stack hidden">
+            <label for="registerName">Full name</label>
+            <input id="registerName" name="name" type="text" autocomplete="name" required placeholder="Enter your name">
+
+            <label for="registerEmail">Email address</label>
+            <input id="registerEmail" name="email" type="email" autocomplete="email" required placeholder="Enter your email">
+
+            <label for="registerPassword">Password</label>
+            <input id="registerPassword" name="password" type="password" autocomplete="new-password" minlength="6" required placeholder="At least 6 characters">
+
+            <label for="registerRole">Account type</label>
+            <select id="registerRole" name="role">
+                <option value="Customer">Customer</option>
+                <option value="Provider">Provider</option>
+            </select>
+
+            <button class="primary-button full-width" type="submit">Create account</button>
+            <p id="registerMessage" class="form-message" role="status" aria-live="polite"></p>
+        </form>
+
+        <p class="demo-note">Student project demo: account and marketplace data are stored in this browser only.</p>
+    </main>
+</body>
+</html>
